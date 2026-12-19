@@ -1,0 +1,122 @@
+
+layout(local_size_x=128) in;
+struct Particle { vec4 p;vec4 v; };
+layout(std430,binding=0) buffer Original { Particle src[]; };
+layout(std430,binding=1) buffer Predict { vec4 pred[]; };
+layout(std430,binding=2) buffer Temp { vec4 tmp[]; };
+layout(std430,binding=3) buffer Heads { int heads[]; };
+layout(std430,binding=4) buffer Links { int links[]; };
+layout(std430,binding=5) buffer Correction { vec4 corr[]; };
+layout(std430,binding=6) buffer Surface { vec4 state[]; };
+uniform int N,mask;
+uniform float dt,dx,invDx,time,hit;
+uniform sampler2D sdfTex;
+uniform mat3 T;
+uniform vec3 rc;
+const float h=2.04;
+const float invH=1./h;
+const float poly=315./(64.*3.14159265*h*h*h);
+ivec3 cell(vec3 p){return ivec3(floor(p*(invH*invDx)));}
+int index1(ivec3 c){return ((c.x*69316799)^(c.y*19349663)^(c.z*83492791))&mask;}
+vec3 con(vec3 p){
+ vec3 v=transpose(T)*(p-rc);
+ float r=length(v.xy);
+ if(time<hit+.055 && v.z<.965 && v.z>-.1 && r<1.11){
+    vec2 uv=(vec2(r,v.z)+vec2(0,.219))/1.42;
+    vec4 sdf=textureLod(sdfTex,uv,0.);
+    float d=sdf.z+.51*dx;
+    float margin=.023+dx*.89;
+    vec3 n=vec3(sdf.x*v.xy/max(.000001,r),sdf.y);
+    if(v.z>.898){
+       vec3 pp=vec3(v.xy/max(.0001,r)*.988,.908);
+       vec3 delta=v-pp;
+       float l=length(delta);
+       d=.0122+.51*dx-l;
+       n=-delta/max(.00001,l);
+    }else if(sdf.z>margin){
+       d=.025+.53*dx-sdf.z;
+       n=-n;
+    }
+    if(d>0.){
+       float t0=hit+.001+length(p-vec3(1.072,.045,0.))*.012;
+       float block=1.-smoothstep(t0,t0+.007,time);
+       p-=T*n*min(d,dx*.92)*block;
+    }
+ }
+ p.z=max(dx*.48,p.z);
+ return p;
+}
+void main(){
+ int i=int(gl_GlobalInvocationID.x);if(i>=N)return;
+#if PHASE==0
+ vec3 p=src[i].p.xyz,v=src[i].v.xyz;
+ vec3 q=transpose(T)*(p-rc);
+ vec3 force=vec3(0,0,-54.5);
+ if(time<.04){
+    // directed swell travelling in from the port quarter
+    float surge=exp(-pow(abs((time+.041)/.040),2.));
+    float ww=exp(-pow(abs((q.y-.185)*3.72),2.));
+    force+=T*(vec3(7.,-1.,0.)*smoothstep(-.30,-.085,time)+
+        vec3(34.,-3.,72.)*surge*ww*smoothstep(.23,.76,q.x)*smoothstep(.36,.68,q.z));
+    force.z+=(15.*sin(q.x*11.+q.y*5.-time*24.)+10.*cos(q.y*17.-q.x*6.+time*28.)+
+        7.*sin(q.x*40.-q.y*8.-time*33.))*smoothstep(.34,.75,q.z)*(1.-smoothstep(-.115,-.03,time));
+ }
+ pred[i]=vec4(con(p+dt*(v+force*dt)),0.);
+#elif PHASE==1
+ int c=index1(cell(pred[i].xyz));
+ links[i]=atomicExchange(heads[c],i);
+#elif PHASE==2 || PHASE==3 || PHASE==4
+ vec3 p=pred[i].xyz;
+ ivec3 cc=cell(p);
+ float rho=0.,gradSum=0.,weight=0.;
+ vec3 dv=vec3(0.),grad=vec3(0.);
+ #if PHASE==4
+ vec3 vel=(p-src[i].p.xyz)/dt;
+ #endif
+ for(int k=0;k<27;k++){
+    ivec3 c=cc+ivec3(k%3,(k/3)%3,k/9)-1;
+    int j=heads[index1(c)];
+    for(int safety=0;j>=0&&safety<160;safety++){
+       vec3 pj=pred[j].xyz;
+       vec3 d=(p-pj)*invDx;
+       float s=max(1.-dot(d,d)*(invH*invH),0.);
+       if(s>0.){
+         vec3 g=(-6.*poly/(h*h))*s*s*d;
+         float w=poly*s*s*s;
+         #if PHASE==2
+          rho+=w;
+          grad+=g;gradSum+=dot(g,g);
+         #elif PHASE==3
+          float scorr=-.0017*pow(s,6.)+.00021*(1.-s);
+          dv+=(tmp[j].x+tmp[i].x+scorr)*g;
+         #else
+          dv+=w*((pj-src[j].p.xyz)/dt-vel);
+          weight+=w;
+          grad+=w*d;
+         #endif
+       }
+       j=links[j];
+    }
+ }
+ #if PHASE==2
+ float lambda=-max(0.,rho-1.012)/(gradSum+dot(grad,grad)+.24);
+ tmp[i]=vec4(lambda,rho,0.,0.);
+ #elif PHASE==3
+ // Jacobi: write to own correction buffer. pred is read-only until next dispatch.
+ corr[i]=vec4(con(p+dx*dv*.76),0.);
+ #else
+ vel+=.025*dv;
+ vel-=grad*(dt*22.);
+ if(p.z<dx*.51 && vel.z<0.)vel.z*=.37;
+ vel*=min(1.,32./max(1.e-8,length(vel)));
+ vel*=1.-.018*dt;
+ tmp[i]=vec4(vel,weight);
+ #endif
+#elif PHASE==5
+ src[i].p=pred[i];
+ src[i].v=tmp[i];
+ state[i]=vec4(pred[i].xyz,length(tmp[i].xyz));
+#elif PHASE==6
+ pred[i]=corr[i];
+#endif
+}

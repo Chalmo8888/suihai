@@ -1,0 +1,10 @@
+﻿《碎海》声音素材署名
+
+发布影片时可将下面的署名放入作品简介。
+
+“Oculus Audio Pack 01” by Oculus VR, LLC (https://developers.meta.com/vr/downloads/package/oculus-audio-pack-1/), licensed under CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/). Files renamed to the UCS naming convention, OGG previews transcoded from the original WAVs. 本片对部分录音作剪辑、变调、滤波和混音。
+
+配乐用到 VSCO 2 Community Edition 和 Meta Piano 的单音采样。画面用到 Poly Haven 的环境光与表面纹理。这些采样和视觉资源按 CC0 提供。
+https://github.com/sgossner/VSCO-2-CE
+https://github.com/facebookincubator/Meta-open-sound/tree/main/systems/instruments/meta-piano
+https://polyhaven.com/license

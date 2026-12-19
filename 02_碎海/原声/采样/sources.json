@@ -1,0 +1,847 @@
+{
+ "VSCO_LICENSE.txt": [
+  "https://raw.githubusercontent.com/sgossner/VSCO-2-CE/440300901dfe9275fd84e0b7763af1f8443ae62e/LICENSE",
+  "670154e3538863b2d9891fd5483160fbdfc89164",
+  6555
+ ],
+ "cello_A2.wav": [
+  "https://raw.githubusercontent.com/sgossner/VSCO-2-CE/440300901dfe9275fd84e0b7763af1f8443ae62e/Strings/Cello%20Section/susvib/susvib_A2_v1_1.wav",
+  "76df6b474aff133b2ac9d96bf2466cb6fd865c72",
+  2336738
+ ],
+ "cello_B1.wav": [
+  "https://raw.githubusercontent.com/sgossner/VSCO-2-CE/440300901dfe9275fd84e0b7763af1f8443ae62e/Strings/Cello%20Section/susvib/susvib_B1_v1_1.wav",
+  "d6a4a2d1a688c6ccb4e1e1a56b878c9c93df468b",
+  2372492
+ ],
+ "cello_C1.wav": [
+  "https://raw.githubusercontent.com/sgossner/VSCO-2-CE/440300901dfe9275fd84e0b7763af1f8443ae62e/Strings/Cello%20Section/susvib/susvib_C1_v1_1.wav",
+  "ff87d1ae488d87189f33a0d18550d3bcde012f3d",
+  2347376
+ ],
+ "cello_C3.wav": [
+  "https://raw.githubusercontent.com/sgossner/VSCO-2-CE/440300901dfe9275fd84e0b7763af1f8443ae62e/Strings/Cello%20Section/susvib/susvib_C3_v1_1.wav",
+  "73ccb5dc2cc2a07926a1c41aa3c5621b19f420bf",
+  2444174
+ ],
+ "cello_D2.wav": [
+  "https://raw.githubusercontent.com/sgossner/VSCO-2-CE/440300901dfe9275fd84e0b7763af1f8443ae62e/Strings/Cello%20Section/susvib/susvib_D2_v1_1.wav",
+  "8076f809d4f6a8057f3835e12d22751a25e39252",
+  2550956
+ ],
+ "cello_E1.wav": [
+  "https://raw.githubusercontent.com/sgossner/VSCO-2-CE/440300901dfe9275fd84e0b7763af1f8443ae62e/Strings/Cello%20Section/susvib/susvib_E1_v1_1.wav",
+  "fcd27d29a8c0d520539cef6aad659bf9006ae730",
+  2468348
+ ],
+ "cello_E3.wav": [
+  "https://raw.githubusercontent.com/sgossner/VSCO-2-CE/440300901dfe9275fd84e0b7763af1f8443ae62e/Strings/Cello%20Section/susvib/susvib_E3_v1_1.wav",
+  "63f4d6df3a25fb95f417b5d45b5f8bf6a11107bf",
+  2456672
+ ],
+ "cello_F2.wav": [
+  "https://raw.githubusercontent.com/sgossner/VSCO-2-CE/440300901dfe9275fd84e0b7763af1f8443ae62e/Strings/Cello%20Section/susvib/susvib_F2_v1_1.wav",
+  "78f52c49ddc8a357657d92b05cd89f15beb6c717",
+  2186012
+ ],
+ "cello_G1.wav": [
+  "https://raw.githubusercontent.com/sgossner/VSCO-2-CE/440300901dfe9275fd84e0b7763af1f8443ae62e/Strings/Cello%20Section/susvib/susvib_G1_v1_1.wav",
+  "42a2731d11a4749c3026f0618e21a8c9370c2024",
+  2161700
+ ],
+ "cello_G3.wav": [
+  "https://raw.githubusercontent.com/sgossner/VSCO-2-CE/440300901dfe9275fd84e0b7763af1f8443ae62e/Strings/Cello%20Section/susvib/susvib_G3_v1_1.wav",
+  "7880157fbb8e57fb0b7a694b8569701bc0d942ea",
+  2431598
+ ],
+ "viola_A3.wav": [
+  "https://raw.githubusercontent.com/sgossner/VSCO-2-CE/440300901dfe9275fd84e0b7763af1f8443ae62e/Strings/Viola%20Section/susvib/ViolaEns_susvib_A3_v1_1.wav",
+  "a57d0e5e328257ef14a3dd09b1debea045671527",
+  2491352
+ ],
+ "viola_B2.wav": [
+  "https://raw.githubusercontent.com/sgossner/VSCO-2-CE/440300901dfe9275fd84e0b7763af1f8443ae62e/Strings/Viola%20Section/susvib/ViolaEns_susvib_B2_v1_1.wav",
+  "86e2428bca77c49d795e5e3d5be7dd9b022fce65",
+  2861510
+ ],
+ "viola_C2.wav": [
+  "https://raw.githubusercontent.com/sgossner/VSCO-2-CE/440300901dfe9275fd84e0b7763af1f8443ae62e/Strings/Viola%20Section/susvib/ViolaEns_susvib_C2_v1_1.wav",
+  "b1cfb66c1ab03bdb9adac7e347b427bc61524b94",
+  2642360
+ ],
+ "viola_C4.wav": [
+  "https://raw.githubusercontent.com/sgossner/VSCO-2-CE/440300901dfe9275fd84e0b7763af1f8443ae62e/Strings/Viola%20Section/susvib/ViolaEns_susvib_C4_v1_1.wav",
+  "a88aa6006bbc4ad1b25e4f08eb2d8ac974a7097f",
+  2289656
+ ],
+ "viola_D3.wav": [
+  "https://raw.githubusercontent.com/sgossner/VSCO-2-CE/440300901dfe9275fd84e0b7763af1f8443ae62e/Strings/Viola%20Section/susvib/ViolaEns_susvib_D3_v1_1.wav",
+  "9a3a65b93d871964a666d6a86deec4d29425d828",
+  2789648
+ ],
+ "viola_E2.wav": [
+  "https://raw.githubusercontent.com/sgossner/VSCO-2-CE/440300901dfe9275fd84e0b7763af1f8443ae62e/Strings/Viola%20Section/susvib/ViolaEns_susvib_E2_v1_1.wav",
+  "6401156b3518b6f39e95fdaefc74cc814d6aceb2",
+  2520044
+ ],
+ "viola_F3.wav": [
+  "https://raw.githubusercontent.com/sgossner/VSCO-2-CE/440300901dfe9275fd84e0b7763af1f8443ae62e/Strings/Viola%20Section/susvib/ViolaEns_susvib_F3_v1_1.wav",
+  "f9e0fa27802046cf9ed1e6b5625b6a815b3c09e8",
+  2487818
+ ],
+ "viola_G2.wav": [
+  "https://raw.githubusercontent.com/sgossner/VSCO-2-CE/440300901dfe9275fd84e0b7763af1f8443ae62e/Strings/Viola%20Section/susvib/ViolaEns_susvib_G2_v1_1.wav",
+  "7c6dbafbe1f5de539b5861515f1bf39987e354cb",
+  2001644
+ ],
+ "violin_A3.wav": [
+  "https://raw.githubusercontent.com/sgossner/VSCO-2-CE/440300901dfe9275fd84e0b7763af1f8443ae62e/Strings/Violin%20Section/susVib/VlnEns_susVib_A3_v1.wav",
+  "ec84b89a4b93ecdc7e23d0c023b897b6f151bca7",
+  1890316
+ ],
+ "violin_B2.wav": [
+  "https://raw.githubusercontent.com/sgossner/VSCO-2-CE/440300901dfe9275fd84e0b7763af1f8443ae62e/Strings/Violin%20Section/susVib/VlnEns_susVib_B2_v1.wav",
+  "c2bdf89eed02c0e7fbb11b52799ac62276787ff8",
+  2314360
+ ],
+ "violin_C4.wav": [
+  "https://raw.githubusercontent.com/sgossner/VSCO-2-CE/440300901dfe9275fd84e0b7763af1f8443ae62e/Strings/Violin%20Section/susVib/VlnEns_susVib_C4_v1.wav",
+  "6d81fcafba04ca992a8b85665a56e60337929ce0",
+  2063320
+ ],
+ "violin_D3.wav": [
+  "https://raw.githubusercontent.com/sgossner/VSCO-2-CE/440300901dfe9275fd84e0b7763af1f8443ae62e/Strings/Violin%20Section/susVib/VlnEns_susVib_D3_v1.wav",
+  "e47f9a53d487475fb049039ca7846e11c1ff830a",
+  2061808
+ ],
+ "violin_E4.wav": [
+  "https://raw.githubusercontent.com/sgossner/VSCO-2-CE/440300901dfe9275fd84e0b7763af1f8443ae62e/Strings/Violin%20Section/susVib/VlnEns_susVib_E4_v1.wav",
+  "838b43d3c9e763898817869d411ab26463b7464f",
+  2315540
+ ],
+ "violin_F#3.wav": [
+  "https://raw.githubusercontent.com/sgossner/VSCO-2-CE/440300901dfe9275fd84e0b7763af1f8443ae62e/Strings/Violin%20Section/susVib/VlnEns_susVib_F%233_v1.wav",
+  "996ca7e6b1d9541d2f2fd7f53ba88294693893e7",
+  1585612
+ ],
+ "violin_G2.wav": [
+  "https://raw.githubusercontent.com/sgossner/VSCO-2-CE/440300901dfe9275fd84e0b7763af1f8443ae62e/Strings/Violin%20Section/susVib/VlnEns_susVib_G2_v1.wav",
+  "e2de84e8b912dbfb8df3efe7b8ee241e2bcfa027",
+  2341712
+ ],
+ "violin_G4.wav": [
+  "https://raw.githubusercontent.com/sgossner/VSCO-2-CE/440300901dfe9275fd84e0b7763af1f8443ae62e/Strings/Violin%20Section/susVib/VlnEns_susVib_G4_v1.wav",
+  "81d3994ebbf467cbbc88bb2d2ad0dd94d96e7e04",
+  2330236
+ ],
+ "bass_A#0.wav": [
+  "https://raw.githubusercontent.com/sgossner/VSCO-2-CE/440300901dfe9275fd84e0b7763af1f8443ae62e/Strings/Solo%20Contrabass/SusVib/BKCtbss_SusVib_A%230_v1_rr1.wav",
+  "6121cdd1a2011599c3f016c8bba312902d8dff5f",
+  1336820
+ ],
+ "bass_A1.wav": [
+  "https://raw.githubusercontent.com/sgossner/VSCO-2-CE/440300901dfe9275fd84e0b7763af1f8443ae62e/Strings/Solo%20Contrabass/SusVib/BKCtbss_SusVib_A1_v1_rr1.wav",
+  "552d5297f6a9b0384a4544eda9689fbb1f9f0950",
+  2131692
+ ],
+ "bass_C1.wav": [
+  "https://raw.githubusercontent.com/sgossner/VSCO-2-CE/440300901dfe9275fd84e0b7763af1f8443ae62e/Strings/Solo%20Contrabass/SusVib/BKCtbss_SusVib_C1_v1_rr1.wav",
+  "b0698cd7f3deab8320de5bda1d96d1c3443a51b2",
+  1835940
+ ],
+ "bass_D1.wav": [
+  "https://raw.githubusercontent.com/sgossner/VSCO-2-CE/440300901dfe9275fd84e0b7763af1f8443ae62e/Strings/Solo%20Contrabass/SusVib/BKCtbss_SusVib_D1_v1_rr1.wav",
+  "305eaa62b5a84f1035a8723792fe0f4011d7f9e6",
+  3057536
+ ],
+ "bass_F#0.wav": [
+  "https://raw.githubusercontent.com/sgossner/VSCO-2-CE/440300901dfe9275fd84e0b7763af1f8443ae62e/Strings/Solo%20Contrabass/SusVib/BKCtbss_SusVib_F%230_v1_rr1.wav",
+  "ddd3f5c1bff906167aa16bee3ceb45589fc32f22",
+  1597380
+ ],
+ "bass_F#1.wav": [
+  "https://raw.githubusercontent.com/sgossner/VSCO-2-CE/440300901dfe9275fd84e0b7763af1f8443ae62e/Strings/Solo%20Contrabass/SusVib/BKCtbss_SusVib_F%231_v1_rr1.wav",
+  "cb95407f5853c21b4544a117bcca9cf074f45e71",
+  1153568
+ ],
+ "horn_A#1.wav": [
+  "https://raw.githubusercontent.com/sgossner/VSCO-2-CE/440300901dfe9275fd84e0b7763af1f8443ae62e/Brass/F%20Horn/sus/MOHorn_sus_A%231_v2_1.wav",
+  "62c15504278f9c2dfaa0006530d34a5a3d92ecb0",
+  2740036
+ ],
+ "horn_A2.wav": [
+  "https://raw.githubusercontent.com/sgossner/VSCO-2-CE/440300901dfe9275fd84e0b7763af1f8443ae62e/Brass/F%20Horn/sus/MOHorn_sus_A2_v2_1.wav",
+  "5ea35c7b0bf50d85195ba726380e611817f4ba9a",
+  2542000
+ ],
+ "horn_C1.wav": [
+  "https://raw.githubusercontent.com/sgossner/VSCO-2-CE/440300901dfe9275fd84e0b7763af1f8443ae62e/Brass/F%20Horn/sus/MOHorn_sus_C1_v2_1.wav",
+  "48ea1921e88607d0aea8aece16be6bc2456f6a4e",
+  807756
+ ],
+ "horn_C3.wav": [
+  "https://raw.githubusercontent.com/sgossner/VSCO-2-CE/440300901dfe9275fd84e0b7763af1f8443ae62e/Brass/F%20Horn/sus/MOHorn_sus_C3_v2_1.wav",
+  "9f89dc248404a1a1e0240035ac5fa55c89e9c9cd",
+  2240888
+ ],
+ "horn_D#1.wav": [
+  "https://raw.githubusercontent.com/sgossner/VSCO-2-CE/440300901dfe9275fd84e0b7763af1f8443ae62e/Brass/F%20Horn/sus/MOHorn_sus_D%231_v2_1.wav",
+  "20c33d3ffb3bf369e30359e3eb8b8ac7548adda3",
+  970468
+ ],
+ "horn_D2.wav": [
+  "https://raw.githubusercontent.com/sgossner/VSCO-2-CE/440300901dfe9275fd84e0b7763af1f8443ae62e/Brass/F%20Horn/sus/MOHorn_sus_D2_v2_1.wav",
+  "665f09cf0fe70efdcec1d93b064d5a5a32d6ebe0",
+  2583372
+ ],
+ "horn_F2.wav": [
+  "https://raw.githubusercontent.com/sgossner/VSCO-2-CE/440300901dfe9275fd84e0b7763af1f8443ae62e/Brass/F%20Horn/sus/MOHorn_sus_F2_v2_1.wav",
+  "37655b24ac23b96a47a6bb75c091bedef6913632",
+  2558276
+ ],
+ "horn_G1.wav": [
+  "https://raw.githubusercontent.com/sgossner/VSCO-2-CE/440300901dfe9275fd84e0b7763af1f8443ae62e/Brass/F%20Horn/sus/MOHorn_sus_G1_v2_1.wav",
+  "e09ff9550c6ed4b660baeaba5497040ca7add35e",
+  1300556
+ ],
+ "spic_A2.wav": [
+  "https://raw.githubusercontent.com/sgossner/VSCO-2-CE/440300901dfe9275fd84e0b7763af1f8443ae62e/Strings/Cello%20Section/spic/spic_A2_v2_RR1.wav",
+  "6023bf05728d62289c152b3deb52f0e194dbf146",
+  893588
+ ],
+ "spic_B1.wav": [
+  "https://raw.githubusercontent.com/sgossner/VSCO-2-CE/440300901dfe9275fd84e0b7763af1f8443ae62e/Strings/Cello%20Section/spic/spic_B1_v2_RR1.wav",
+  "7ea6d7230a2c6c29cd6750c9ff3357edb6621ee5",
+  476396
+ ],
+ "spic_C1.wav": [
+  "https://raw.githubusercontent.com/sgossner/VSCO-2-CE/440300901dfe9275fd84e0b7763af1f8443ae62e/Strings/Cello%20Section/spic/spic_C1_v2_RR1.wav",
+  "a8bd5d4e51a6c38c7ce1949cd1b50850eecb51e6",
+  853964
+ ],
+ "spic_C3.wav": [
+  "https://raw.githubusercontent.com/sgossner/VSCO-2-CE/440300901dfe9275fd84e0b7763af1f8443ae62e/Strings/Cello%20Section/spic/spic_C3_v2_RR1.wav",
+  "44110289cbce539a41aabc50f6d48a665f563198",
+  536360
+ ],
+ "spic_D2.wav": [
+  "https://raw.githubusercontent.com/sgossner/VSCO-2-CE/440300901dfe9275fd84e0b7763af1f8443ae62e/Strings/Cello%20Section/spic/spic_D2_v2_RR1.wav",
+  "feaa6ecee38e4b5dd478aaf88c2cb1264cc45c4c",
+  896108
+ ],
+ "spic_E1.wav": [
+  "https://raw.githubusercontent.com/sgossner/VSCO-2-CE/440300901dfe9275fd84e0b7763af1f8443ae62e/Strings/Cello%20Section/spic/spic_E1_v2_RR1.wav",
+  "9d40bd22e27a51218e404019a2b5920529cb2015",
+  459140
+ ],
+ "spic_E3.wav": [
+  "https://raw.githubusercontent.com/sgossner/VSCO-2-CE/440300901dfe9275fd84e0b7763af1f8443ae62e/Strings/Cello%20Section/spic/spic_E3_v2_RR1.wav",
+  "fd37800c131511727ba9f633b14e3d6ddd9bd472",
+  480080
+ ],
+ "spic_F2.wav": [
+  "https://raw.githubusercontent.com/sgossner/VSCO-2-CE/440300901dfe9275fd84e0b7763af1f8443ae62e/Strings/Cello%20Section/spic/spic_F2_v2_RR1.wav",
+  "3c0258c27207d83e8f932c732c74534b077e3c08",
+  339830
+ ],
+ "spic_G3.wav": [
+  "https://raw.githubusercontent.com/sgossner/VSCO-2-CE/440300901dfe9275fd84e0b7763af1f8443ae62e/Strings/Cello%20Section/spic/spic_G3_v2_RR1.wav",
+  "6b4769050f1e77567fd60c15d7318e96b5ebbef1",
+  400208
+ ],
+ "harp_A2.wav": [
+  "https://raw.githubusercontent.com/sgossner/VSCO-2-CE/440300901dfe9275fd84e0b7763af1f8443ae62e/Strings/Harp/KSHarp_A2_mf.wav",
+  "265383d75cb23b2882ca297e6c50908e3ec8247a",
+  2007670
+ ],
+ "harp_A4.wav": [
+  "https://raw.githubusercontent.com/sgossner/VSCO-2-CE/440300901dfe9275fd84e0b7763af1f8443ae62e/Strings/Harp/KSHarp_A4_mf.wav",
+  "acbece38a84e886cb5516e0f29d6ff5d38900fe1",
+  2143618
+ ],
+ "harp_C3.wav": [
+  "https://raw.githubusercontent.com/sgossner/VSCO-2-CE/440300901dfe9275fd84e0b7763af1f8443ae62e/Strings/Harp/KSHarp_C3_mf.wav",
+  "20e91e167e86132bb16601f682c90444779d8a23",
+  1586172
+ ],
+ "harp_C5.wav": [
+  "https://raw.githubusercontent.com/sgossner/VSCO-2-CE/440300901dfe9275fd84e0b7763af1f8443ae62e/Strings/Harp/KSHarp_C5_mf.wav",
+  "748b4b1366616972c2a22e81fc48a86178801c45",
+  1237142
+ ],
+ "harp_D2.wav": [
+  "https://raw.githubusercontent.com/sgossner/VSCO-2-CE/440300901dfe9275fd84e0b7763af1f8443ae62e/Strings/Harp/KSHarp_D2_mf.wav",
+  "2a9d5a18ceb32459a29995a4e68e06c8f78dff5d",
+  1741118
+ ],
+ "harp_D4.wav": [
+  "https://raw.githubusercontent.com/sgossner/VSCO-2-CE/440300901dfe9275fd84e0b7763af1f8443ae62e/Strings/Harp/KSHarp_D4_mf.wav",
+  "342eec5072e2c0a7fb7cb03b6f5b46d84ed6ac69",
+  1921690
+ ],
+ "harp_E3.wav": [
+  "https://raw.githubusercontent.com/sgossner/VSCO-2-CE/440300901dfe9275fd84e0b7763af1f8443ae62e/Strings/Harp/KSHarp_E3_mf.wav",
+  "5c6c7410ae0ff7800214931f9db9a7f52db5987e",
+  2461138
+ ],
+ "harp_E5.wav": [
+  "https://raw.githubusercontent.com/sgossner/VSCO-2-CE/440300901dfe9275fd84e0b7763af1f8443ae62e/Strings/Harp/KSHarp_E5_mf.wav",
+  "20675907d698db011d0c8bc72cf9af4e7a1ac971",
+  1171586
+ ],
+ "harp_G3.wav": [
+  "https://raw.githubusercontent.com/sgossner/VSCO-2-CE/440300901dfe9275fd84e0b7763af1f8443ae62e/Strings/Harp/KSHarp_G3_mf.wav",
+  "a2f7fcc2bce81d039d9c0c529a94159f589f36e1",
+  1806874
+ ],
+ "harp_G5.wav": [
+  "https://raw.githubusercontent.com/sgossner/VSCO-2-CE/440300901dfe9275fd84e0b7763af1f8443ae62e/Strings/Harp/KSHarp_G5_mf.wav",
+  "8e3593345c95368ae9d74591c1046d21de6a8e60",
+  1049778
+ ],
+ "bell_1_short_r01.wav": [
+  "https://raw.githubusercontent.com/sgossner/VSCO-2-CE/440300901dfe9275fd84e0b7763af1f8443ae62e/Miscellania%20Raw/Misc%202/NepaleseBells/fx1_short_r01_main.wav",
+  "071930f3c9ee91df17a3752f961a0296b4dc61f1",
+  576530
+ ],
+ "bell_1_short_r06.wav": [
+  "https://raw.githubusercontent.com/sgossner/VSCO-2-CE/440300901dfe9275fd84e0b7763af1f8443ae62e/Miscellania%20Raw/Misc%202/NepaleseBells/fx1_short_r06_main.wav",
+  "e79ca188cdc3eb34f3d4060d36e5fd72330019c2",
+  931202
+ ],
+ "bell_1_short_r09.wav": [
+  "https://raw.githubusercontent.com/sgossner/VSCO-2-CE/440300901dfe9275fd84e0b7763af1f8443ae62e/Miscellania%20Raw/Misc%202/NepaleseBells/fx1_short_r09_main.wav",
+  "2e905b90910288e9b7c0ee30e1454ee53844f490",
+  639212
+ ],
+ "bell_2_short_r02.wav": [
+  "https://raw.githubusercontent.com/sgossner/VSCO-2-CE/440300901dfe9275fd84e0b7763af1f8443ae62e/Miscellania%20Raw/Misc%202/NepaleseBells/fx2_short_r02_main.wav",
+  "7fcb1590aac4e195541dc00055a88b306d32480c",
+  635492
+ ],
+ "bell_3_short_r01.wav": [
+  "https://raw.githubusercontent.com/sgossner/VSCO-2-CE/440300901dfe9275fd84e0b7763af1f8443ae62e/Miscellania%20Raw/Misc%202/NepaleseBells/fx3_short_r01_main.wav",
+  "e873e98c45853462065585be686d5b658c3835de",
+  437180
+ ],
+ "bell__long2.wav": [
+  "https://raw.githubusercontent.com/sgossner/VSCO-2-CE/440300901dfe9275fd84e0b7763af1f8443ae62e/Miscellania%20Raw/Misc%202/NepaleseBells/fx_long2_main.wav",
+  "91f7d1fb15ee91c632e99989dca857e085f52446",
+  6599672
+ ],
+ "bell__med.wav": [
+  "https://raw.githubusercontent.com/sgossner/VSCO-2-CE/440300901dfe9275fd84e0b7763af1f8443ae62e/Miscellania%20Raw/Misc%202/NepaleseBells/fx_med_main.wav",
+  "183f01f36697b5c30b41328cd72aa61b03fcd853",
+  1931504
+ ],
+ "bassdrum.wav": [
+  "https://raw.githubusercontent.com/sgossner/VSCO-2-CE/440300901dfe9275fd84e0b7763af1f8443ae62e/VSCO%201%20Percussion/drums/bass/bdrum_f_1.wav",
+  "73c4f779f59b275b34888b0025bb0b88b3363959",
+  2275664
+ ],
+ "drum.wav": [
+  "https://raw.githubusercontent.com/sgossner/VSCO-2-CE/440300901dfe9275fd84e0b7763af1f8443ae62e/VSCO%201%20Percussion/drums/bass/bdrum2_pp_1.wav",
+  "d24a4cd7b264378f768bf2f8833bb624b34ada11",
+  925666
+ ],
+ "roll.wav": [
+  "https://raw.githubusercontent.com/sgossner/VSCO-2-CE/440300901dfe9275fd84e0b7763af1f8443ae62e/VSCO%201%20Percussion/varMetal/Cymbals/susp/susp_hit_softmall_roll2_cresc.wav",
+  "36232dc58de4b92e8399133dc640ada927d4c64b",
+  2547556
+ ],
+ "bowl.mp3": [
+  "https://raw.githubusercontent.com/sgossner/VSCO-2-CE/440300901dfe9275fd84e0b7763af1f8443ae62e/VSCO%201%20Percussion/varMetal/Gong/gong/hit_light1.mp3",
+  "6bb544244886d1316d052d43f0030564faf3f769",
+  167634
+ ],
+ "hit.mp3": [
+  "https://raw.githubusercontent.com/sgossner/VSCO-2-CE/440300901dfe9275fd84e0b7763af1f8443ae62e/VSCO%201%20Percussion/varMetal/Gong/gong/hit_full1.mp3",
+  "ee666f6c358ca7cb3c20bda8a921572a14b34343",
+  838404
+ ],
+ "cym.wav": [
+  "https://raw.githubusercontent.com/sgossner/VSCO-2-CE/440300901dfe9275fd84e0b7763af1f8443ae62e/VSCO%201%20Percussion/varMetal/Cymbals/susp/susp_hit_softmall_mp.wav",
+  "749408b35e4baa25d0be91bd5045284569aa8c35",
+  4661452
+ ],
+ "Piano_LICENSE.txt": [
+  "https://raw.githubusercontent.com/facebookincubator/Meta-open-sound/514c926efecdb3c7812bf00eedf8e5c8d61dd681/systems/instruments/meta-piano/LICENSE",
+  "0e259d42c996742e9e3cba14c677129b2c1b6311",
+  7048
+ ],
+ "piano_A3.ogg": [
+  "https://raw.githubusercontent.com/facebookincubator/Meta-open-sound/514c926efecdb3c7812bf00eedf8e5c8d61dd681/systems/instruments/meta-piano/ogg/INSPiano_Vel02_A3_01.ogg",
+  "8f4a2ae14877624e26e0e2d3a6553a2106f03d92",
+  150353
+ ],
+ "piano_A4.ogg": [
+  "https://raw.githubusercontent.com/facebookincubator/Meta-open-sound/514c926efecdb3c7812bf00eedf8e5c8d61dd681/systems/instruments/meta-piano/ogg/INSPiano_Vel02_A4_01.ogg",
+  "bbebff4c36690433ce80911b3d63a513f809fed3",
+  113007
+ ],
+ "piano_A5.ogg": [
+  "https://raw.githubusercontent.com/facebookincubator/Meta-open-sound/514c926efecdb3c7812bf00eedf8e5c8d61dd681/systems/instruments/meta-piano/ogg/INSPiano_Vel02_A5_01.ogg",
+  "88c8d117976684b84fdce1e435e66840cfb35c3c",
+  138519
+ ],
+ "piano_As2.ogg": [
+  "https://raw.githubusercontent.com/facebookincubator/Meta-open-sound/514c926efecdb3c7812bf00eedf8e5c8d61dd681/systems/instruments/meta-piano/ogg/INSPiano_Vel02_As2_01.ogg",
+  "55c26da41ca2a93473be26cb4ead8d0235d13ca1",
+  184490
+ ],
+ "piano_C4.ogg": [
+  "https://raw.githubusercontent.com/facebookincubator/Meta-open-sound/514c926efecdb3c7812bf00eedf8e5c8d61dd681/systems/instruments/meta-piano/ogg/INSPiano_Vel02_C4_01.ogg",
+  "bbb0e05eae2d987bcff9c9b0c576325d635b9960",
+  150476
+ ],
+ "piano_C5.ogg": [
+  "https://raw.githubusercontent.com/facebookincubator/Meta-open-sound/514c926efecdb3c7812bf00eedf8e5c8d61dd681/systems/instruments/meta-piano/ogg/INSPiano_Vel02_C5_01.ogg",
+  "3e02bf34cdcb8c40981455c4aa199f9fc4fc2f43",
+  132295
+ ],
+ "piano_Cs5.ogg": [
+  "https://raw.githubusercontent.com/facebookincubator/Meta-open-sound/514c926efecdb3c7812bf00eedf8e5c8d61dd681/systems/instruments/meta-piano/ogg/INSPiano_Vel02_Cs5_01.ogg",
+  "f6d4e2401ca3e675b18c2eb90572cbcd25eebad8",
+  131735
+ ],
+ "piano_D2.ogg": [
+  "https://raw.githubusercontent.com/facebookincubator/Meta-open-sound/514c926efecdb3c7812bf00eedf8e5c8d61dd681/systems/instruments/meta-piano/ogg/INSPiano_Vel02_D2_01.ogg",
+  "ffaf6f26cbb9ab3b380ad2e245c4c127806ede1e",
+  168930
+ ],
+ "piano_D3.ogg": [
+  "https://raw.githubusercontent.com/facebookincubator/Meta-open-sound/514c926efecdb3c7812bf00eedf8e5c8d61dd681/systems/instruments/meta-piano/ogg/INSPiano_Vel02_D3_01.ogg",
+  "deb7bf8caa6057dac0eada22b1ebac0634ee16cf",
+  188695
+ ],
+ "piano_D4.ogg": [
+  "https://raw.githubusercontent.com/facebookincubator/Meta-open-sound/514c926efecdb3c7812bf00eedf8e5c8d61dd681/systems/instruments/meta-piano/ogg/INSPiano_Vel02_D4_01.ogg",
+  "617fbba068f7437347f0ab3d156cf701fe8959ac",
+  180501
+ ],
+ "piano_D5.ogg": [
+  "https://raw.githubusercontent.com/facebookincubator/Meta-open-sound/514c926efecdb3c7812bf00eedf8e5c8d61dd681/systems/instruments/meta-piano/ogg/INSPiano_Vel02_D5_01.ogg",
+  "c78c5370303470572e29e19a4075d97b2dd44ebc",
+  112216
+ ],
+ "piano_D6.ogg": [
+  "https://raw.githubusercontent.com/facebookincubator/Meta-open-sound/514c926efecdb3c7812bf00eedf8e5c8d61dd681/systems/instruments/meta-piano/ogg/INSPiano_Vel02_D6_01.ogg",
+  "2f5594c1f3b1f395ca367617afb57ef29f9d8c93",
+  68460
+ ],
+ "piano_E4.ogg": [
+  "https://raw.githubusercontent.com/facebookincubator/Meta-open-sound/514c926efecdb3c7812bf00eedf8e5c8d61dd681/systems/instruments/meta-piano/ogg/INSPiano_Vel02_E4_01.ogg",
+  "c7e7ed1892a6474b58363ec2abf26274283d7e1c",
+  212113
+ ],
+ "piano_E5.ogg": [
+  "https://raw.githubusercontent.com/facebookincubator/Meta-open-sound/514c926efecdb3c7812bf00eedf8e5c8d61dd681/systems/instruments/meta-piano/ogg/INSPiano_Vel02_E5_01.ogg",
+  "ecf3da78597c0a345373df478fd5d265eee16e8e",
+  141452
+ ],
+ "piano_F4.ogg": [
+  "https://raw.githubusercontent.com/facebookincubator/Meta-open-sound/514c926efecdb3c7812bf00eedf8e5c8d61dd681/systems/instruments/meta-piano/ogg/INSPiano_Vel02_F4_01.ogg",
+  "ad6e385fdb8919ed8c5f4badeb1177b1ec4393db",
+  93287
+ ],
+ "piano_F5.ogg": [
+  "https://raw.githubusercontent.com/facebookincubator/Meta-open-sound/514c926efecdb3c7812bf00eedf8e5c8d61dd681/systems/instruments/meta-piano/ogg/INSPiano_Vel02_F5_01.ogg",
+  "04523e4eaa5f23f74cc75dc45e58981c6ee77a26",
+  139897
+ ],
+ "piano_Fs4.ogg": [
+  "https://raw.githubusercontent.com/facebookincubator/Meta-open-sound/514c926efecdb3c7812bf00eedf8e5c8d61dd681/systems/instruments/meta-piano/ogg/INSPiano_Vel02_Fs4_01.ogg",
+  "a6da976d0d21424c52c1ba5eb095a23e0171b43e",
+  127985
+ ],
+ "piano_Fs5.ogg": [
+  "https://raw.githubusercontent.com/facebookincubator/Meta-open-sound/514c926efecdb3c7812bf00eedf8e5c8d61dd681/systems/instruments/meta-piano/ogg/INSPiano_Vel02_Fs5_01.ogg",
+  "6c368789c552159a1ef7f198963853c009c12400",
+  132335
+ ],
+ "piano_G5.ogg": [
+  "https://raw.githubusercontent.com/facebookincubator/Meta-open-sound/514c926efecdb3c7812bf00eedf8e5c8d61dd681/systems/instruments/meta-piano/ogg/INSPiano_Vel02_G5_01.ogg",
+  "df0f78967763f3fdb01a738d4bc26b2cb89466a5",
+  82088
+ ],
+ "Oculus_LICENSE.txt": [
+  "https://raw.githubusercontent.com/facebookincubator/Meta-open-sound/514c926efecdb3c7812bf00eedf8e5c8d61dd681/corpora/oculus-audio-pack/LICENSE",
+  "4ea99c213c5c0c005ae4e80df8e52169d06896ec",
+  18656
+ ],
+ "Oculus_ATTRIBUTION.md": [
+  "https://raw.githubusercontent.com/facebookincubator/Meta-open-sound/514c926efecdb3c7812bf00eedf8e5c8d61dd681/corpora/oculus-audio-pack/ATTRIBUTION.md",
+  "52cf03adc6c6aa2f89184fb16358c6e0aed90a53",
+  486
+ ],
+ "rain.ogg": [
+  "https://raw.githubusercontent.com/facebookincubator/Meta-open-sound/514c926efecdb3c7812bf00eedf8e5c8d61dd681/corpora/oculus-audio-pack/ogg/RAINVege_ForestRain_LOOP_01.ogg",
+  "48618d985df2dc9bdbad70579e30aa14408362ce",
+  947485
+ ],
+ "rainsheet.ogg": [
+  "https://raw.githubusercontent.com/facebookincubator/Meta-open-sound/514c926efecdb3c7812bf00eedf8e5c8d61dd681/corpora/oculus-audio-pack/ogg/RAIN_CityRain_LOOP_01.ogg",
+  "fe1078ebcf1d0bc1254356ea78107c175906ed11",
+  962858
+ ],
+ "surge.ogg": [
+  "https://raw.githubusercontent.com/facebookincubator/Meta-open-sound/514c926efecdb3c7812bf00eedf8e5c8d61dd681/corpora/oculus-audio-pack/ogg/WATRWave_OceanWaves_LOOP_01.ogg",
+  "3c1108f6ba8410fde697b2296498002f8a4fc062",
+  867635
+ ],
+ "submersion.ogg": [
+  "https://raw.githubusercontent.com/facebookincubator/Meta-open-sound/514c926efecdb3c7812bf00eedf8e5c8d61dd681/corpora/oculus-audio-pack/ogg/AMBUndwtr_Underwater_LOOP_01.ogg",
+  "1159b8fc1c6303426b8c84126f5723769e4b98eb",
+  588117
+ ],
+ "bubble.ogg": [
+  "https://raw.githubusercontent.com/facebookincubator/Meta-open-sound/514c926efecdb3c7812bf00eedf8e5c8d61dd681/corpora/oculus-audio-pack/ogg/WATRBubl_WaterBubbles_LOOP_01.ogg",
+  "0d5c2284526603d133cbe152131bce6806fbb390",
+  529609
+ ],
+ "ripples.ogg": [
+  "https://raw.githubusercontent.com/facebookincubator/Meta-open-sound/514c926efecdb3c7812bf00eedf8e5c8d61dd681/corpora/oculus-audio-pack/ogg/WATRLap_WaterLapping_LOOP_01.ogg",
+  "85b791df8fb7fabf6f5d72bbde4c2f99e4a93c94",
+  1128762
+ ],
+ "ice.ogg": [
+  "https://raw.githubusercontent.com/facebookincubator/Meta-open-sound/514c926efecdb3c7812bf00eedf8e5c8d61dd681/corpora/oculus-audio-pack/ogg/GLASBrk_WindowPaneSmallBreak_OS_01.ogg",
+  "33b2114687523dd0639ff8d46396e315fc3684f1",
+  13080
+ ],
+ "ceramic.ogg": [
+  "https://raw.githubusercontent.com/facebookincubator/Meta-open-sound/514c926efecdb3c7812bf00eedf8e5c8d61dd681/corpora/oculus-audio-pack/ogg/CERMImpt_CeramicSmallImpact_OS_01.ogg",
+  "079e8d270c227435cf9c1d7445a416a0101b4f16",
+  16544
+ ],
+ "wood.ogg": [
+  "https://raw.githubusercontent.com/facebookincubator/Meta-open-sound/514c926efecdb3c7812bf00eedf8e5c8d61dd681/corpora/oculus-audio-pack/ogg/WOODImpt_LargeWoodDrop_OS_01.ogg",
+  "12c908a2741e00c5cd48da45d12fa89504c71625",
+  12005
+ ],
+ "drag.ogg": [
+  "https://raw.githubusercontent.com/facebookincubator/Meta-open-sound/514c926efecdb3c7812bf00eedf8e5c8d61dd681/corpora/oculus-audio-pack/ogg/WOODFric_LargeWoodMetalDrag_OS_01.ogg",
+  "a4b57a5cf85b13d6b992c1d38b1ca0d7265c229e",
+  36882
+ ],
+ "oak1.ogg": [
+  "https://raw.githubusercontent.com/facebookincubator/Meta-open-sound/514c926efecdb3c7812bf00eedf8e5c8d61dd681/corpora/oculus-audio-pack/ogg/WOODFric_CreaksCreepy_OS_01.ogg",
+  "6eb2c2d7a6421d78a4f8e288273523fcbc482578",
+  42588
+ ],
+ "oak2.ogg": [
+  "https://raw.githubusercontent.com/facebookincubator/Meta-open-sound/514c926efecdb3c7812bf00eedf8e5c8d61dd681/corpora/oculus-audio-pack/ogg/WOODFric_CreaksCreepy_OS_02.ogg",
+  "f88595c415fb9f453aac767996cbd898024b4aed",
+  40450
+ ],
+ "glass.ogg": [
+  "https://raw.githubusercontent.com/facebookincubator/Meta-open-sound/514c926efecdb3c7812bf00eedf8e5c8d61dd681/corpora/oculus-audio-pack/ogg/GLASBrk_GlassBottleBreak_OS_01.ogg",
+  "302006db9a54617e2f444fb2ddfca4ea35a51776",
+  16299
+ ],
+ "tink.ogg": [
+  "https://raw.githubusercontent.com/facebookincubator/Meta-open-sound/514c926efecdb3c7812bf00eedf8e5c8d61dd681/corpora/oculus-audio-pack/ogg/GLASImpt_GlassBottleDrop_OS_01.ogg",
+  "ea00ce1df356c77cbb70a756069ab79db598ca88",
+  19092
+ ],
+ "leaf.ogg": [
+  "https://raw.githubusercontent.com/facebookincubator/Meta-open-sound/514c926efecdb3c7812bf00eedf8e5c8d61dd681/corpora/oculus-audio-pack/ogg/VEGELeaf_MovementThroughBushes_OS_01.ogg",
+  "b5bf664ed9f52a68a7d3cbb816c01f76ae1a8ef8",
+  72220
+ ],
+ "room.ogg": [
+  "https://raw.githubusercontent.com/facebookincubator/Meta-open-sound/514c926efecdb3c7812bf00eedf8e5c8d61dd681/corpora/oculus-audio-pack/ogg/AMBHome_RoomTone_LOOP_01.ogg",
+  "bf2541c9a2092f77b920fd7b4b1b550bd44ebf64",
+  1145434
+ ],
+ "trees.ogg": [
+  "https://raw.githubusercontent.com/facebookincubator/Meta-open-sound/514c926efecdb3c7812bf00eedf8e5c8d61dd681/corpora/oculus-audio-pack/ogg/WINDVege_LightWindTreesBirds_LOOP_01.ogg",
+  "44fc6726008fecc2be583bb515d83b1743db0573",
+  744823
+ ],
+ "lake.ogg": [
+  "https://raw.githubusercontent.com/facebookincubator/Meta-open-sound/514c926efecdb3c7812bf00eedf8e5c8d61dd681/corpora/oculus-audio-pack/ogg/AMBLake_LakeShore_LOOP_01.ogg",
+  "ac8a07b34fe120a3ee70c2700552992246f48bbd",
+  909591
+ ],
+ "beach.ogg": [
+  "https://raw.githubusercontent.com/facebookincubator/Meta-open-sound/514c926efecdb3c7812bf00eedf8e5c8d61dd681/corpora/oculus-audio-pack/ogg/AMBSea_BeachWavesStonesBirds_LOOP_01.ogg",
+  "0654661d9086e7e11af33ade5cadcdaa58a5c0da",
+  1464255
+ ],
+ "water0.ogg": [
+  "https://raw.githubusercontent.com/facebookincubator/Meta-open-sound/514c926efecdb3c7812bf00eedf8e5c8d61dd681/corpora/oculus-audio-pack/ogg/BOATRow_RowboatOarRowing_OS_01.ogg",
+  "26a779d21c34799c94e032f49b32d568ea1f6599",
+  42631
+ ],
+ "water1.ogg": [
+  "https://raw.githubusercontent.com/facebookincubator/Meta-open-sound/514c926efecdb3c7812bf00eedf8e5c8d61dd681/corpora/oculus-audio-pack/ogg/BOATRow_RowboatOarRowing_OS_03.ogg",
+  "46da1d9930991a33326cabc7bba1504456faf09d",
+  50043
+ ],
+ "water2.ogg": [
+  "https://raw.githubusercontent.com/facebookincubator/Meta-open-sound/514c926efecdb3c7812bf00eedf8e5c8d61dd681/corpora/oculus-audio-pack/ogg/BOATRow_RowboatOarRowing_OS_05.ogg",
+  "8fff333dbbda67661aff90a2675aa90d8862464e",
+  47664
+ ],
+ "falls.ogg": [
+  "https://raw.githubusercontent.com/facebookincubator/Meta-open-sound/514c926efecdb3c7812bf00eedf8e5c8d61dd681/corpora/oculus-audio-pack/ogg/WATRFall_Waterfall_LOOP_01.ogg",
+  "903dfb081c2236de6f191549b37a9a3cf838afab",
+  835097
+ ],
+ "river.ogg": [
+  "https://raw.githubusercontent.com/facebookincubator/Meta-open-sound/514c926efecdb3c7812bf00eedf8e5c8d61dd681/corpora/oculus-audio-pack/ogg/WATRFlow_River_LOOP_01.ogg",
+  "cf2efe4ee437db35f76d9f2c9457cace5909c55f",
+  803453
+ ],
+ "pages.ogg": [
+  "https://raw.githubusercontent.com/facebookincubator/Meta-open-sound/514c926efecdb3c7812bf00eedf8e5c8d61dd681/corpora/oculus-audio-pack/ogg/PAPRHndl_BookPageTurns_OS_01.ogg",
+  "6d1b1cc552c7e0e79006c6aaefcf5d406b13ba00",
+  49762
+ ],
+ "crumple.ogg": [
+  "https://raw.githubusercontent.com/facebookincubator/Meta-open-sound/514c926efecdb3c7812bf00eedf8e5c8d61dd681/corpora/oculus-audio-pack/ogg/PAPRHndl_PaperCrumple_OS_01.ogg",
+  "48f2feae3180d43469c6984f5d0840dcd386e257",
+  38639
+ ],
+ "torn.ogg": [
+  "https://raw.githubusercontent.com/facebookincubator/Meta-open-sound/514c926efecdb3c7812bf00eedf8e5c8d61dd681/corpora/oculus-audio-pack/ogg/PAPRRip_PaperTear_OS_01.ogg",
+  "2899c002eb92607e7b02b3f6d3828de378131712",
+  11451
+ ],
+ "wisp.ogg": [
+  "https://raw.githubusercontent.com/facebookincubator/Meta-open-sound/514c926efecdb3c7812bf00eedf8e5c8d61dd681/corpora/oculus-audio-pack/ogg/PAPRImpt_PaperBallDrop_OS_01.ogg",
+  "f58148c7000cb08921cd6823e1799654a04871b9",
+  16965
+ ],
+ "flag.ogg": [
+  "https://raw.githubusercontent.com/facebookincubator/Meta-open-sound/514c926efecdb3c7812bf00eedf8e5c8d61dd681/corpora/oculus-audio-pack/ogg/CLOTHFlp_FlagFlapping_LOOP_01.ogg",
+  "9d86180e1e85b6c37ee0a5147787e81f47fd8572",
+  190294
+ ],
+ "cloth1.ogg": [
+  "https://raw.githubusercontent.com/facebookincubator/Meta-open-sound/514c926efecdb3c7812bf00eedf8e5c8d61dd681/corpora/oculus-audio-pack/ogg/CLOTHMvmt_ClothingMovement_OS_01.ogg",
+  "348104506c19e9f841c3e94102cadd6a6d3fd1cb",
+  11004
+ ],
+ "cloth2.ogg": [
+  "https://raw.githubusercontent.com/facebookincubator/Meta-open-sound/514c926efecdb3c7812bf00eedf8e5c8d61dd681/corpora/oculus-audio-pack/ogg/CLOTHMvmt_ClothingMovement_OS_02.ogg",
+  "5144dae41a98ed2bf33bbe68d766f5c80e83ccba",
+  10413
+ ],
+ "cloth3.ogg": [
+  "https://raw.githubusercontent.com/facebookincubator/Meta-open-sound/514c926efecdb3c7812bf00eedf8e5c8d61dd681/corpora/oculus-audio-pack/ogg/CLOTHMvmt_ClothingMovement_OS_03.ogg",
+  "cc3d81b629e853de23f40a900a17a842ea9b78ab",
+  15549
+ ],
+ "cloth4.ogg": [
+  "https://raw.githubusercontent.com/facebookincubator/Meta-open-sound/514c926efecdb3c7812bf00eedf8e5c8d61dd681/corpora/oculus-audio-pack/ogg/CLOTHMvmt_ClothingMovement_OS_04.ogg",
+  "7837917e0ee7a7a4aed74d0d2688d69c9a725865",
+  13087
+ ],
+ "book.ogg": [
+  "https://raw.githubusercontent.com/facebookincubator/Meta-open-sound/514c926efecdb3c7812bf00eedf8e5c8d61dd681/corpora/oculus-audio-pack/ogg/OBJBook_BookOpen_OS_01.ogg",
+  "a1ec470cc912e568784869b5dca5e54d424f1107",
+  14021
+ ],
+ "swish1.ogg": [
+  "https://raw.githubusercontent.com/facebookincubator/Meta-open-sound/514c926efecdb3c7812bf00eedf8e5c8d61dd681/corpora/oculus-audio-pack/ogg/SWSH_Swoosh_OS_01.ogg",
+  "82823f7e515bc12c77bd3ce2cc13ab7e29487f7b",
+  10052
+ ],
+ "swish2.ogg": [
+  "https://raw.githubusercontent.com/facebookincubator/Meta-open-sound/514c926efecdb3c7812bf00eedf8e5c8d61dd681/corpora/oculus-audio-pack/ogg/SWSH_Swoosh_OS_04.ogg",
+  "f5e0fcb002da130b3c1bf27b86f32f3bb57c4f4b",
+  10526
+ ],
+ "flute_A3.wav": [
+  "https://raw.githubusercontent.com/sgossner/VSCO-2-CE/440300901dfe9275fd84e0b7763af1f8443ae62e/Woodwinds/Flute/susNV/LDFlute_susNV_A3_v1_1.wav",
+  "b690a4d0006b73699176dd2fab82a9249966e33b",
+  2706216
+ ],
+ "flute_A4.wav": [
+  "https://raw.githubusercontent.com/sgossner/VSCO-2-CE/440300901dfe9275fd84e0b7763af1f8443ae62e/Woodwinds/Flute/susNV/LDFlute_susNV_A4_v1_1.wav",
+  "3007213aa6264efe0619c7321bf2e8df7966b0a2",
+  3460842
+ ],
+ "flute_C3.wav": [
+  "https://raw.githubusercontent.com/sgossner/VSCO-2-CE/440300901dfe9275fd84e0b7763af1f8443ae62e/Woodwinds/Flute/susNV/LDFlute_susNV_C3_v1_1.wav",
+  "ac3b6e4b90480a5a64798c2c399f16ea95754015",
+  2642490
+ ],
+ "flute_C4.wav": [
+  "https://raw.githubusercontent.com/sgossner/VSCO-2-CE/440300901dfe9275fd84e0b7763af1f8443ae62e/Woodwinds/Flute/susNV/LDFlute_susNV_C4_v1_1.wav",
+  "ea9cc7ff40975e8d3917c6e8fa13f67167e142f2",
+  2722056
+ ],
+ "flute_E3.wav": [
+  "https://raw.githubusercontent.com/sgossner/VSCO-2-CE/440300901dfe9275fd84e0b7763af1f8443ae62e/Woodwinds/Flute/susNV/LDFlute_susNV_E3_v1_1.wav",
+  "7a921854e39f8addf99a4dc8e4b3f27e187142c2",
+  2874126
+ ],
+ "flute_E4.wav": [
+  "https://raw.githubusercontent.com/sgossner/VSCO-2-CE/440300901dfe9275fd84e0b7763af1f8443ae62e/Woodwinds/Flute/susNV/LDFlute_susNV_E4_v1_1.wav",
+  "3f351c4623be881464381ac8de2c3cfef99ac646",
+  2591256
+ ],
+ "breath_A3.wav": [
+  "https://raw.githubusercontent.com/sgossner/VSCO-2-CE/440300901dfe9275fd84e0b7763af1f8443ae62e/Woodwinds/Flute/expvib/LDFlute_expvib_A3_v1_1.wav",
+  "5227a2e44dcafb78d9d265c6ccc5b2dd30627b8f",
+  2837844
+ ],
+ "breath_A4.wav": [
+  "https://raw.githubusercontent.com/sgossner/VSCO-2-CE/440300901dfe9275fd84e0b7763af1f8443ae62e/Woodwinds/Flute/expvib/LDFlute_expvib_A4_v1_1.wav",
+  "f67d076c1fa9f038065543f21dbb060598ffe7a4",
+  3003534
+ ],
+ "breath_C3.wav": [
+  "https://raw.githubusercontent.com/sgossner/VSCO-2-CE/440300901dfe9275fd84e0b7763af1f8443ae62e/Woodwinds/Flute/expvib/LDFlute_expvib_C3_v1_1.wav",
+  "7ad5ee7616fa365c824764750947cd1c824858ff",
+  2642046
+ ],
+ "breath_C4.wav": [
+  "https://raw.githubusercontent.com/sgossner/VSCO-2-CE/440300901dfe9275fd84e0b7763af1f8443ae62e/Woodwinds/Flute/expvib/LDFlute_expvib_C4_v1_1.wav",
+  "d0b324d952d80520a7201cf22ccc17891def64b7",
+  3142338
+ ],
+ "breath_E3.wav": [
+  "https://raw.githubusercontent.com/sgossner/VSCO-2-CE/440300901dfe9275fd84e0b7763af1f8443ae62e/Woodwinds/Flute/expvib/LDFlute_expvib_E3_v1_1.wav",
+  "f5d3a85a9a3f656a8c57cd4ef0c1da1bfa701483",
+  2136570
+ ],
+ "breath_E4.wav": [
+  "https://raw.githubusercontent.com/sgossner/VSCO-2-CE/440300901dfe9275fd84e0b7763af1f8443ae62e/Woodwinds/Flute/expvib/LDFlute_expvib_E4_v1_1.wav",
+  "f6fd2ab0aa0d9172a2124ef323c8d991bd2803ad",
+  2878710
+ ],
+ "reed_A#2.wav": [
+  "https://raw.githubusercontent.com/sgossner/VSCO-2-CE/440300901dfe9275fd84e0b7763af1f8443ae62e/Woodwinds/Clarinet/susLong/DCClar_susLong_A%232_v1_rr1_sum.wav",
+  "c02251ea67183260dd5f3b4cca97eeb0e8f23bed",
+  1825324
+ ],
+ "reed_A#3.wav": [
+  "https://raw.githubusercontent.com/sgossner/VSCO-2-CE/440300901dfe9275fd84e0b7763af1f8443ae62e/Woodwinds/Clarinet/susLong/DCClar_susLong_A%233_v1_rr1_sum.wav",
+  "f8db827226f661779d8965737fa0850d8275be9a",
+  1599888
+ ],
+ "reed_D2.wav": [
+  "https://raw.githubusercontent.com/sgossner/VSCO-2-CE/440300901dfe9275fd84e0b7763af1f8443ae62e/Woodwinds/Clarinet/susLong/DCClar_susLong_D2_v1_rr1_sum.wav",
+  "22e4849edce9f5f75473852d71b1a71e75502505",
+  806612
+ ],
+ "reed_D3.wav": [
+  "https://raw.githubusercontent.com/sgossner/VSCO-2-CE/440300901dfe9275fd84e0b7763af1f8443ae62e/Woodwinds/Clarinet/susLong/DCClar_susLong_D3_v1_rr1_sum.wav",
+  "8f3f973a0d69c3c721f1eb8b27f208c80bd17ceb",
+  2230948
+ ],
+ "reed_F2.wav": [
+  "https://raw.githubusercontent.com/sgossner/VSCO-2-CE/440300901dfe9275fd84e0b7763af1f8443ae62e/Woodwinds/Clarinet/susLong/DCClar_susLong_F2_v1_rr1_sum.wav",
+  "a8b913d7e923c58f150e757f1748da37c80587b4",
+  1527412
+ ],
+ "reed_F3.wav": [
+  "https://raw.githubusercontent.com/sgossner/VSCO-2-CE/440300901dfe9275fd84e0b7763af1f8443ae62e/Woodwinds/Clarinet/susLong/DCClar_susLong_F3_v1_rr1_sum.wav",
+  "31ac755ac1dff319c409505d26706d9851bb7e92",
+  1762976
+ ],
+ "solo_A3.wav": [
+  "https://raw.githubusercontent.com/sgossner/VSCO-2-CE/440300901dfe9275fd84e0b7763af1f8443ae62e/Strings/Solo%20Violin/Arco%20Vib/LLVln_ArcoVib_A3_p.wav",
+  "7122b440f4dbd148a81319fca1d04a550710cef3",
+  2911130
+ ],
+ "solo_A4.wav": [
+  "https://raw.githubusercontent.com/sgossner/VSCO-2-CE/440300901dfe9275fd84e0b7763af1f8443ae62e/Strings/Solo%20Violin/Arco%20Vib/LLVln_ArcoVib_A4_p.wav",
+  "e8667671328e1cfcd769a7624c26fac133ad7b0f",
+  2612122
+ ],
+ "solo_A5.wav": [
+  "https://raw.githubusercontent.com/sgossner/VSCO-2-CE/440300901dfe9275fd84e0b7763af1f8443ae62e/Strings/Solo%20Violin/Arco%20Vib/LLVln_ArcoVib_A5_p.wav",
+  "5eb8185d8ca9b3f34110654c2779e587de513921",
+  2562122
+ ],
+ "solo_C4.wav": [
+  "https://raw.githubusercontent.com/sgossner/VSCO-2-CE/440300901dfe9275fd84e0b7763af1f8443ae62e/Strings/Solo%20Violin/Arco%20Vib/LLVln_ArcoVib_C4_p.wav",
+  "9f876cafa572a8719e2e93fc994c5303992b8e62",
+  3096650
+ ],
+ "solo_C5.wav": [
+  "https://raw.githubusercontent.com/sgossner/VSCO-2-CE/440300901dfe9275fd84e0b7763af1f8443ae62e/Strings/Solo%20Violin/Arco%20Vib/LLVln_ArcoVib_C5_p.wav",
+  "71f0671d77cf8b79ce1a18ba20d9661e24f086fc",
+  2498790
+ ],
+ "solo_E4.wav": [
+  "https://raw.githubusercontent.com/sgossner/VSCO-2-CE/440300901dfe9275fd84e0b7763af1f8443ae62e/Strings/Solo%20Violin/Arco%20Vib/LLVln_ArcoVib_E4_p.wav",
+  "99279ebc21258ab48aae6eb63d1eb7538f28d306",
+  2600174
+ ],
+ "solo_E5.wav": [
+  "https://raw.githubusercontent.com/sgossner/VSCO-2-CE/440300901dfe9275fd84e0b7763af1f8443ae62e/Strings/Solo%20Violin/Arco%20Vib/LLVln_ArcoVib_E5_p.wav",
+  "670865e19772aceab538850ea7a0d1a86024d955",
+  2517094
+ ],
+ "solo_G3.wav": [
+  "https://raw.githubusercontent.com/sgossner/VSCO-2-CE/440300901dfe9275fd84e0b7763af1f8443ae62e/Strings/Solo%20Violin/Arco%20Vib/LLVln_ArcoVib_G3_p.wav",
+  "bc5f7d33610abbc3000f432562f36063f1d3d725",
+  2788822
+ ],
+ "solo_G4.wav": [
+  "https://raw.githubusercontent.com/sgossner/VSCO-2-CE/440300901dfe9275fd84e0b7763af1f8443ae62e/Strings/Solo%20Violin/Arco%20Vib/LLVln_ArcoVib_G4_p.wav",
+  "7324564c663bf239802020287c217b27c76b8142",
+  2594066
+ ],
+ "solo_G5.wav": [
+  "https://raw.githubusercontent.com/sgossner/VSCO-2-CE/440300901dfe9275fd84e0b7763af1f8443ae62e/Strings/Solo%20Violin/Arco%20Vib/LLVln_ArcoVib_G5_p.wav",
+  "a0ac97ce56dcbfb7b622abd2aa3c61678053f791",
+  2596714
+ ],
+ "trem_A2.wav": [
+  "https://raw.githubusercontent.com/sgossner/VSCO-2-CE/440300901dfe9275fd84e0b7763af1f8443ae62e/Strings/Violin%20Section/Trem/VlnEns_Trem_A2_v1.wav",
+  "b28d43995483f64a32dfaddbdd8769f8fd35ad89",
+  2002132
+ ],
+ "trem_A3.wav": [
+  "https://raw.githubusercontent.com/sgossner/VSCO-2-CE/440300901dfe9275fd84e0b7763af1f8443ae62e/Strings/Violin%20Section/Trem/VlnEns_Trem_A3_v1.wav",
+  "6ca230c6b393661456b0bd423171698ed0e6961e",
+  1702732
+ ],
+ "trem_B2.wav": [
+  "https://raw.githubusercontent.com/sgossner/VSCO-2-CE/440300901dfe9275fd84e0b7763af1f8443ae62e/Strings/Violin%20Section/Trem/VlnEns_Trem_B2_v1.wav",
+  "79681a92f03713cd267d3960e9523b42fb3525bd",
+  1777112
+ ],
+ "trem_B4.wav": [
+  "https://raw.githubusercontent.com/sgossner/VSCO-2-CE/440300901dfe9275fd84e0b7763af1f8443ae62e/Strings/Violin%20Section/Trem/VlnEns_Trem_B4_v1.wav",
+  "e65a4bd927527566921ab8bf848dd2d93823c8e3",
+  1661532
+ ],
+ "trem_C4.wav": [
+  "https://raw.githubusercontent.com/sgossner/VSCO-2-CE/440300901dfe9275fd84e0b7763af1f8443ae62e/Strings/Violin%20Section/Trem/VlnEns_Trem_C4_v1.wav",
+  "09557ef0aacba149134d4d2a002810521040645d",
+  1633776
+ ],
+ "trem_D3.wav": [
+  "https://raw.githubusercontent.com/sgossner/VSCO-2-CE/440300901dfe9275fd84e0b7763af1f8443ae62e/Strings/Violin%20Section/Trem/VlnEns_Trem_D3_v1.wav",
+  "2e8354f7829d070b6a974c36c56bcc3544678ee4",
+  2316212
+ ],
+ "trem_E4.wav": [
+  "https://raw.githubusercontent.com/sgossner/VSCO-2-CE/440300901dfe9275fd84e0b7763af1f8443ae62e/Strings/Violin%20Section/Trem/VlnEns_Trem_E4_v1.wav",
+  "79a43accef11a57dde4a39b6b7aef0d291834661",
+  1555896
+ ],
+ "trem_F#3.wav": [
+  "https://raw.githubusercontent.com/sgossner/VSCO-2-CE/440300901dfe9275fd84e0b7763af1f8443ae62e/Strings/Violin%20Section/Trem/VlnEns_Trem_F%233_v1.wav",
+  "1384eeefa5ddd8423f47f492cdef76d3b0197e48",
+  1829444
+ ],
+ "trem_G2.wav": [
+  "https://raw.githubusercontent.com/sgossner/VSCO-2-CE/440300901dfe9275fd84e0b7763af1f8443ae62e/Strings/Violin%20Section/Trem/VlnEns_Trem_G2_v1.wav",
+  "45da6cab10e5cc2581319f99f64f18cfbe6f35ed",
+  1937288
+ ],
+ "trem_G4.wav": [
+  "https://raw.githubusercontent.com/sgossner/VSCO-2-CE/440300901dfe9275fd84e0b7763af1f8443ae62e/Strings/Violin%20Section/Trem/VlnEns_Trem_G4_v1.wav",
+  "7383ee7406104a63393ea279a73305b60b2e88fa",
+  1717532
+ ]
+}

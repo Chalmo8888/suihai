@@ -1,0 +1,32 @@
+struct Speck {vec4 p;vec4 v;vec4 c;};
+layout(std430,binding=0) readonly buffer Cloud {Speck points[];};
+layout(std430,binding=2) readonly buffer Order {uint backToFront[];};
+out vec2 uv;
+flat out vec4 flame;
+flat out vec3 view;
+flat out float ty,elong,rotation;
+const vec2 corners[6]=vec2[6](vec2(-1.,-1.),vec2(1.,-1.),vec2(1.,1.),vec2(1.,1.),vec2(-1.,1.),vec2(-1.,-1.));
+void main(){
+    Speck sp=points[backToFront[gl_InstanceID]];
+    vec3 p=sp.p.xyz;
+    vec3 vel=sp.v.xyz;
+    uv=corners[gl_VertexID%6];
+    ty=sp.v.w;
+    vec4 c=project(p);
+    vec4 tip=project(p+vel);
+    vec2 s=(tip.xy/tip.w-c.xy/c.w)*(.25*res);
+    float len=length(s);
+    vec2 front=len>.021?normalize(s):vec2(0.,1.);
+    vec2 side=vec2(front.y,-front.x);
+    float realSize=sp.p.w*res.y*zoom/c.w;
+    float radius=max(realSize,.694);
+    elong=len/radius;
+    rotation=atan(front.x,front.y);
+    c.xy+=2.*c.w*(side*(uv.x*radius)+front*(uv.y*(len+radius)))/res;
+    gl_Position=c;
+    view=normalize(eye-p);
+    float k=min(1.,realSize/radius);
+    flame=sp.c;
+    flame.a*=k*(ty==1.?1.:k)*sm(.111,.639,c.w);
+    if(ty==0.)flame.a*=1./(1.+.255*elong);
+}

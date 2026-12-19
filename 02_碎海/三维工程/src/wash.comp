@@ -1,0 +1,85 @@
+layout(local_size_x=8,local_size_y=8,local_size_z=8) in;
+layout(rgba16f,binding=0) writeonly uniform image3D dst;
+layout(r16f,binding=1) writeonly uniform image3D scalar;
+uniform sampler3D seed,mist,flow,oldFlow,proj,rhs,spin,source;
+uniform int task;
+uniform float t,rate;
+uniform ivec3 size;
+const ivec3 x=ivec3(1,0,0),y=ivec3(0,1,0),z=ivec3(0,0,1);
+ivec3 bound(ivec3 q){return clamp(q,ivec3(0),size-1);}
+float P(ivec3 q){return texelFetch(proj,bound(q),0).x;}
+vec4 V(ivec3 q){return texelFetch(flow,bound(q),0);}
+float C(ivec3 q){return texelFetch(spin,bound(q),0).w;}
+vec4 O(ivec3 q){return texelFetch(oldFlow,bound(q),0);}
+vec3 turb(vec3 p){
+ vec3 a=textureLod(mist,p,.0).xyz;
+ vec3 b=textureLod(mist,p+vec3(.21,.317,.168),.0).xyz;
+ vec3 c=textureLod(mist,p+vec3(.51,.04,.761),.0).xyz;
+ return ((a+b.yzx+c.zxy)*.333-.5)*7.94;
+}
+void main(){
+ ivec3 i=ivec3(gl_GlobalInvocationID);
+ vec3 dx=1./vec3(size);
+ vec3 p=(vec3(i)+.5)*dx;
+ if(task==0){
+    vec3 u=turb(p*.374);
+    vec3 v=turb(p*1.37);
+    vec3 init=vec3(.022,-.446,-.083)+(.171*u+.068*v);
+    imageStore(dst,i,vec4(init*rate,0.));imageStore(scalar,i,vec4(.0));
+ }else if(task==8){
+    float ink=texelFetch(seed,i,0).r;
+    imageStore(scalar,i,vec4(ink));
+ }else if(task==1){
+    vec3 v=V(i).xyz;
+    vec3 m=textureLod(flow,p-.5*v*dx,.0).xyz;
+    imageStore(dst,i,textureLod(flow,p-dx*m,.0));
+ }else if(task==2){
+    // MacCormack correction. Limit extrema to the eight source voxels.
+    vec4 value=V(i);
+    vec4 old=O(i);
+    vec4 back=textureLod(flow,p+dx*value.xyz,.0);
+    vec4 fixedValue=value+.463*(old-back);
+    ivec3 q=ivec3(floor(vec3(i)-old.xyz));
+    vec4 a=O(q),b=O(q+x),c=O(q+y),d=O(q+x+y);
+    vec4 e=O(q+z),f=O(q+z+x),g=O(q+z+y),h=O(q+z+x+y);
+    vec4 lo=min(min(min(a,b),min(c,d)),min(min(e,f),min(g,h)));
+    vec4 hi=max(max(max(a,b),max(c,d)),max(max(e,f),max(g,h)));
+    vec4 v=clamp(fixedValue,lo,hi);
+    vec3 eddy=turb(.837*p+vec3(.201,.1,.389)+.00054*t);
+    float birth=4.5+11.*(1.-smoothstep(.25,.81,eddy.y))+.7*eddy.x;
+    float strength=smoothstep(birth,birth+6.,t)*(1.-smoothstep(birth+13.,birth+34.,t));
+    float ink=texelFetch(source,i,0).x*strength;
+    float dye=v.w;
+    vec3 dir=normalize(vec3(.185*eddy.x,-.941,-.218-.339*eddy.y));
+    vec3 force=vec3(.0,-.034,-.059)*dye+.126*ink*dir;
+    force+=.022*eddy*dye;
+    v.xyz+=force*rate*rate;
+    v.w=min(1.,dye*.99736+.382*ink*rate);
+    imageStore(dst,i,v);
+ }else if(task==3){
+    vec3 a=V(i+x).xyz-V(i-x).xyz,b=V(i+y).xyz-V(i-y).xyz,c=V(i+z).xyz-V(i-z).xyz;
+    float div=.5*(a.x+b.y+c.z);
+    vec3 w=.5*vec3(b.z-c.y,c.x-a.z,a.y-b.x);
+    imageStore(dst,i,vec4(w,length(w)));imageStore(scalar,i,vec4(div));
+ }else if(task==4){
+    float d=texelFetch(rhs,i,0).x;
+    float v=P(i+x)+P(i-x)+P(i+y)+P(i-y)+P(i+z)+P(i-z);
+    float outval=(v-d)*.16667;
+    imageStore(scalar,i,vec4(outval));
+ }else if(task==5){
+    vec4 vel=V(i);
+    vec3 grad=.5*vec3(P(i+x)-P(i-x),P(i+y)-P(i-y),P(i+z)-P(i-z));
+    vec3 N=vec3(C(i+x)-C(i-x),C(i+y)-C(i-y),C(i+z)-C(i-z));
+    N*=inversesqrt(dot(N,N)+.00000001);
+    vec3 w=texelFetch(spin,i,0).xyz;
+    vec3 conf=.089*cross(N,w);
+    vec3 f=vel.xyz-grad+conf;
+    vec3 b=min(p,1.-p);
+    float border=smoothstep(.0,.043,min(b.x,min(b.y,b.z)));
+    f=mix(vec3(.006,-.281,-.148)*rate,f*.9983,border);
+    vel=vec4(clamp(f,vec3(-2.47),vec3(2.47)),vel.w*border);
+    imageStore(dst,i,vel);
+ }else{
+    imageStore(scalar,i,vec4(V(i).w));
+ }
+}

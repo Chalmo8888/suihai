@@ -1,0 +1,200 @@
+// Wave froth, rain and detached drops. Reconstruct the position and tangent
+// at the launch time, then integrate a ballistic arc in the local gust.
+// The time map is common to the swell, the camera and the particles.
+layout(local_size_x=128) in;
+struct Speck {vec4 p;vec4 v;vec4 c;};
+layout(std430,binding=0) writeonly buffer Cloud {Speck points[];};
+layout(std430,binding=2) writeonly buffer DepthTable {uvec2 depthKeys[];};
+layout(std430,binding=1) buffer Cmd {uint vertexCount;uint instanceCount;uint first;uint baseInstance;};
+uniform int no,rn,bw,heroCount,limit;
+uniform float shutterSpan,rescale;
+uniform float boatLen;
+const vec2 WIND=vec2(-.9294,-.369);
+uint mix32(uint x){
+ x^=x>>16;x*=0x7feb352du;x^=x>>15;x*=0x846ca68bu;x^=x>>16;return x;
+}
+vec3 random3(uint i){
+ uint a=mix32(i*1548647u+8314973u);
+ uint b=mix32(i*2713539u+511907u);
+ return vec3(a,b,mix32(a^b))*(1./4294967296.);
+}
+void addPoint(vec3 p,float size,vec3 travel,float typ,vec3 rgb,float alpha){
+ // During the opening pull-out every particle keeps its seed and
+ // history. Reveal flecks with opacity, never by changing index ranges.
+ if(shot==0)alpha*=sm(.52,.87,unit);
+ if(alpha<.00059||size<.000089)return;
+ vec4 clip=VP*vec4(p,1.);
+ float pad=(length(travel)+size+2.*ap)*zoom*2.;
+ if(clip.w<.082||abs(clip.x)>clip.w*1.096+pad||abs(clip.y)>clip.w*1.096+pad)return;
+ uint j=atomicAdd(instanceCount,1u);
+ if(j>=uint(limit)){atomicMin(instanceCount,uint(limit));return;}
+ // All admitted depths are positive. Sort their inverted float bits
+ // from far to near. The stable particle ID breaks exact depth ties.
+ depthKeys[j]=uvec2(gl_GlobalInvocationID.x,~floatBitsToUint(clip.w));
+ points[j].p=vec4(p,size);
+ points[j].v=vec4(travel,typ);
+ points[j].c=vec4(rgb,min(.997,alpha));
+}
+vec3 tint(vec3 p){
+ vec3 d=normalize(p-eye);
+ float mu=sat(dot(sun,d));
+ float d0=pow(mu,11.);
+ float mn=pow(mu,51.);
+ return mix(vec3(.142,.261,.371),vec3(.801,1.062,1.411),.147+.339*d0+.467*mn+.163*sm(-.17,.97,p.z))*(1.+burst*.76);
+}
+void precip(uint i,vec3 r){
+ uint id=i+124995u;
+ vec3 a=random3(id+18991u);
+ float farRing=step(.429,a.y);
+ vec3 box=mix(vec3(13.,14.,12.4),vec3(40.,40.,23.),farRing);
+ vec3 local=eye-axis[2]*box.z*.316;
+ vec3 vel=vec3(WIND*(2.88+.615*a.x)*wind+vec2(.1,.5),-5.34-3.67*a.z);
+ float dtime=tm*airspeed;
+ vec3 p=local+box*(fract(r+(dtime*vel-local)/box)-.5);
+ float dist=distance(p,eye);
+ if(p.z<-.76||dist<.26)return;
+ float weight=rain*mix(1.,.682,farRing)*sm(23.,13.,dist)*sm(.269,2.29,dist)*sm(-.67,.14,p.z);
+ weight*=.89+.239*sm(-.78,.74,p.z);
+ float radius=(.00088+.00172*pow(a.y,3.)+.00129*a.x)*rescale;
+ float shade=(.37+.71*pow(a.x,2.))*(.81+.76*sm(.87,.986,r.x));
+ float albedo=weight*(.516+.612*a.x);
+ vec3 tail=vel*(.0131+.007*a.y)*mix(1.,.17,flurries);
+ vec3 rgb=tint(p)*shade;
+ addPoint(p,radius,tail,1.,rgb,.39*albedo);
+}
+vec3 launch(vec2 u,float age,out float jac,out vec2 velocity){
+ vec2 q=u;
+ float z=0.;vec2 offset=vec2(0.);
+ vec2 wind=vec2(0.);
+ vec3 dx=vec3(1.,0.,0.);
+ vec3 dy=vec3(0.,1.,0.);
+ for(int j=0;j<8;j++){
+    vec4 a=sw[j];
+    float k=a.z;
+    float omega=sqrt(9.81*k);
+    float ph=dot(q,a.xy)*k+phase[j].x-(tm-age)*omega;
+    float s=sin(ph),c=cos(ph);
+    float h=a.w*ag.x;
+    z+=h*c;
+    offset-=a.xy*(h*phase[j].y*s);
+    wind+=a.xy*(h*phase[j].y*c*omega);
+    vec3 deriv=-h*k*vec3(a.xy*phase[j].y*c,s);
+    dx+=deriv*a.x;dy+=deriv*a.y;
+ }
+ // Short-wave packets use their dominant phase speeds.
+ vec2 f0=fftUV(q+2.56*age*WIND,period.x,textureSize(d0,0));
+ vec2 f1=fftUV(q+1.09*age*WIND,period.y,textureSize(d1,0));
+ vec4 a=textureLod(n0,f0,.41),b=textureLod(n1,f1,.572);
+ jac=cross(dx,dy).z*.931+.069-.936*(1.-a.w)-.529*(1.-b.w);
+ velocity=wind*.72+WIND*(.77+.59*ag.x);
+ return vec3(q+offset,z)+textureLod(d0,f0,.0).xyz+textureLod(d1,f1,.0).xyz;
+}
+void flecks(uint i,vec3 r){
+ uint group=i/8u;
+ vec3 g=random3(group+125273u);
+ vec3 f=random3(group+224713u);
+ float cloud=step(.891,f.z);
+ float wide=step(.431,f.y);
+ float width=mix(14.663,38.756,wide);
+ vec2 center=boat.xy+vec2(.0,3.63)*wide;
+ vec2 u=center+(fract(g.xy-center/width)-.5)*width;
+ float life=.507+.221*f.x;
+ float shift=(tm/life+g.z+.109*r.z);
+ float phase=fract(shift);
+ float dt=phase*life;
+ u+=.151*(r.xy-.5);
+ float jac;vec2 vel;
+ vec3 p=launch(u,dt,jac,vel);
+ vec3 a=random3(i+553317u+uint(floor(shift))*7927u);
+ float crest=sm(.629,.026,jac+.057*(a.y-.5));
+ float lift=sm(-.43,.457,p.z);
+ if(crest*lift<.003)return;
+ float speed=1.8+1.86*f.z+.87*a.y;
+ vec3 launchVel=vec3(vel+(.417+1.27*f.z)*WIND+(r.xy-.5)*2.29,speed*(.49+.616*crest)*(.56+.491*r.x));
+ vec3 grav=vec3(2.54*WIND,-9.81);
+ vec3 v=launchVel+dt*grav;
+ p+=dt*(launchVel+.5*dt*grav);
+ p.z+=.011;
+ float dist=distance(p,eye);
+ float alpha=sm(.0,.047,phase)*sm(1.,.561,phase)*lift*crest;
+ float size=(.0023+.0086*pow(r.y,3.))*(1.+.96*wide);
+ float gloss=pow(sat(dot(-normalize(eye-p),sun)),18.);
+ vec3 key=tint(p);
+ float mask=sm(1.,.721,abs(u.x-center.x)*2./width)*sm(1.,.739,abs(u.y-center.y)*2./width)*sm(.167,.83,ag.x);
+ alpha*=mask*rescale*sm(37.,17.,dist);
+ float flash=pow(a.x,9.)*(.89+3.472*gloss);
+ vec3 rgb=key*(.651+.65*a.y+flash);
+ if(cloud>.5 && r.z>.514){
+    addPoint(p,.139+.321*a.x,v*shutterSpan,2.,rgb*.784,.086*alpha);
+ }else{
+    addPoint(p,size,v*shutterSpan,.0,rgb,.876*alpha);
+ }
+}
+void bowWave(uint i,vec3 r){
+ vec3 a=random3(i+2971843u);
+ float side=r.z<.5?-1.:1.;
+ float life=.28+.26*a.y;
+ float t=fract(tm/life+r.y);
+ float dt=t*life;
+ float x=-.324+.692*r.x;
+ float width=.097+.044*sm(.419,.086,abs(x));
+ vec3 g=random3(uint(floor(tm/life+r.y))*19391u+i+823731u);
+ vec3 base=(model*vec4(x,side*width,-.049,1.)).xyz;
+ float gain=.44+.56*sm(-.16,.37,x);
+ vec3 local=vec3(-1.321-.98*g.x,side*(.484+1.19*a.z),(.381+2.246*g.y)*gain);
+ vec3 v=normalize(mat3(model)*local)*length(local);
+ v.z+=.37+.473*pow(g.z,5.);
+ vec3 p=base+v*dt;v.z-=9.81*dt;
+ p.z-=4.905*dt*dt;
+ float alt=1.-sm(.13,.46,abs(base.z-boat.z));
+ float w=sm(.0,.062,t)*sm(.88,.364,t)*sm(.0,.77,ag.x)*(.8+.38*x)*alt;
+ float size=.000947+.0061*pow(a.x,3.);
+ float near=sm(.44,2.6,distance(p,eye));
+ vec3 rgb=tint(p)*(.589+a.y+pow(g.x,8.)*2.7);
+ addPoint(p,size,v*shutterSpan,0.,rgb,w*near*.472*rescale*(1.-flurries));
+}
+void highSplash(uint i,vec3 r){
+ // The column lifts apart at the moment the horizon gives way.
+ vec3 a=random3(i+675407u);
+ float t=tm-27.895;
+ float angle=TAU*fract(2.65*r.x);
+ vec2 origin=vec2(1.631,.28)+vec2(cos(angle)*1.194,sin(angle)*.823)*(.697+.829*a.y);
+ float h=.76+.27*cos(6.*angle+.79);
+ float energy=.254+.513*sq(sin(angle*2.-1.43))+.271*sq(sin(angle*9.018));
+ float len=(.61+1.948*r.z)*energy;
+ float upward=(1.97+5.33*energy)*(.562+.416*r.y);
+ vec3 vel=vec3(cos(angle)*len-.77,sin(angle)*len,upward);
+ float tick=max(.0,t-(.071+.124*abs(cos(angle*4.))+.044*a.y));
+ vec3 p=vec3(origin,h)+tick*vel;
+ p.z-=4.905*tick*tick;
+ vel.z-=9.81*tick;
+ float weight=flurries*sm(.0,.137,tick)*sm(-.1,.71,p.z);
+ float sz=.0012+.0074*pow(a.z,12.)+.0178*pow(a.z,88.);
+ if(r.x>.627){
+
+    float reach=max(.0,t-.047-.14*r.z);
+    vec2 n=vec2(cos(angle),sin(angle));
+    vec2 start=vec2(1.526,.301)+n*vec2(1.21,.71);
+    float side=abs(n.x);
+    float power=.318+.59*side+.164*sin(5.*angle);
+    float vv=(3.21+3.453*r.y)*power;
+    vec2 dir=vec2(-.762,.03)+n*(.62+1.889*a.y);
+    p=vec3(start+reach*dir,.681+reach*vv-7.893*reach*reach);
+    p+=.312*(a-.5);
+    vel=vec3(dir,vv-reach*15.786);
+    sz*=.797;
+    weight*=.98*sm(.0,.093,reach);
+ }
+ weight*=.71+.253*sm(-.41,.54,sin(angle));
+ p.xy+=.25*(a.xy-.5)*tick;
+ vec3 k=tint(p)*(.76+.89*pow(a.x,3.));
+ addPoint(p,sz,vel*shutterSpan*.274,3.,k,.906*weight);
+}
+void main(){
+ uint i=gl_GlobalInvocationID.x;
+ vec3 r=random3(i+77u);
+ if(i<uint(no))flecks(i,r);
+ else if(i<uint(no+rn))precip(i,r);
+ else if(i<uint(no+rn+bw))bowWave(i,r);
+ else if(i<uint(no+rn+bw+heroCount))highSplash(i,r);
+}
